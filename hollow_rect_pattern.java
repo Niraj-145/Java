@@ -5,6 +5,7 @@ public class hollow_rect_pattern {
       Scanner sc = new Scanner(System.in);
       System.out.print("Enter no. of row :");
       int row = sc.nextInt();
+        //somthindbh is beter
       System.out.print("Enter no. of col :");
       int col = sc.nextInt();
 
