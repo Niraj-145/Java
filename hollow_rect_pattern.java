@@ -3,8 +3,10 @@ import java.util.*;
 public class hollow_rect_pattern {
     public static void main(String[] args) {
       Scanner sc = new Scanner(System.in);
+        
       System.out.print("Enter no. of row :");
       int row = sc.nextInt();
+        
       System.out.print("Enter no. of col :");
       int col = sc.nextInt();
 
