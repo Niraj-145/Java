@@ -1,3 +1,5 @@
+// 6. Area Of Rhombus
+ 
 import java.util.Scanner;
 public class AreaOfRhombus {
     public static void main(String[] args){

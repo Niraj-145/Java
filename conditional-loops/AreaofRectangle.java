@@ -1,3 +1,4 @@
+// 3. Area Of Rectangle Program 
 import java.util.Scanner;
 public class AreaofRectangle {
     public static void main(String[] args) {

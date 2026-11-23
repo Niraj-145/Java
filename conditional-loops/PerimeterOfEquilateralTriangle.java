@@ -1,3 +1,4 @@
+// 9. Perimeter Of Equilateral Triangle
 import java.util.*;
 public class PerimeterOfEquilateralTriangle {
     public static void main(String[] args) {

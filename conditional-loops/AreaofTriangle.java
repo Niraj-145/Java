@@ -1,4 +1,4 @@
-// package conditional-loops;
+// 2. Area Of Triangle
 
 import java.util.Scanner;
 public class AreaofTriangle {

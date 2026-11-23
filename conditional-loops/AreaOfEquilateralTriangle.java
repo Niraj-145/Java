@@ -1,3 +1,4 @@
+// 7. Area Of Equilateral Triangle
 import java.util.*;
 public class AreaOfEquilateralTriangle {
     public static void main(String[] args) {
